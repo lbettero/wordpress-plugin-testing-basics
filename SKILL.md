@@ -1,16 +1,23 @@
 ---
 name: wordpress-plugin-testing-basics
-description: Plan, run and document WordPress plugin regression tests for shipped packages, hooks and user journeys.
+description: Planeja, executa e documenta testes de regressão de plugins WordPress para pacotes distribuídos, hooks e jornadas de usuário.
+metadata:
+  version: "1.0.0"
 ---
 
-# WordPress Plugin Testing Basics
+# Fundamentos de testes de plugins WordPress
 
-1. Record the exact source revision or ZIP and actual WordPress, PHP, database and plugin dependency versions. Use a disposable site with synthetic content.
-2. Choose cases for the affected behavior and prioritize the lowest supported environment and the environment affected by the change.
-3. Use unit tests for isolated logic, WordPress integration tests for hooks and persistence, and browser tests for user-facing actions. Record expected outcomes and the user role for each case.
-4. When distribution is in scope, install the exact ZIP and verify activation and the primary workflow. Test upgrade, deactivation and uninstall when behavior or data retention changes.
-5. Record status per case and environment with commands or UI evidence. Rerun the failing case and relevant regressions after an authorized fix.
+1. Registre a revisão exata do código ou do ZIP e as versões efetivas do WordPress, PHP, banco de dados e dependências do plugin. Use um site descartável com conteúdo fictício.
+2. Escolha casos para o comportamento afetado. Priorize o ambiente mínimo suportado e o ambiente afetado pela mudança.
+3. Use testes unitários para lógica isolada, testes de integração com WordPress para hooks e persistência e testes de navegador para ações na interface. Registre o resultado esperado e o papel do usuário em cada caso.
+4. Quando a distribuição estiver no escopo, instale o ZIP exato e verifique a ativação e o fluxo principal. Teste atualização, desativação e desinstalação quando houver alterações de comportamento ou retenção de dados.
+5. Registre o estado de cada caso por ambiente, com comandos ou evidências da interface. Após uma correção autorizada, repita o caso que falhou e as regressões pertinentes.
 
-## Example
+## Exemplo
 
-Install the build on a fresh site, publish a page with the plugin shortcode and view it as a visitor. Record activation, rendered controls and the result of the primary action.
+Instale o pacote em um site novo, publique uma página com o shortcode do plugin e abra-a como visitante. Registre a ativação, os controles exibidos e o resultado da ação principal.
+
+## Autoria e fontes
+
+- Autoria e adaptação: Lívia Bettero (Voxiferum), conforme o [README](README.md). A edição básica deriva da skill WordPress Plugin Testing, da HumanitasTech, identificada no mesmo arquivo.
+- O [padrão editorial](https://github.com/lbettero/padronizar-skills/tree/v1.0.1) orientou esta revisão, preparada com o Codex.
